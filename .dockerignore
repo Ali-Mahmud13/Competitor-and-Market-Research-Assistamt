@@ -1,0 +1,8 @@
+node_modules
+.next
+.env
+.env*.local
+coverage
+service-account*.json
+firebase-service-account*.json
+npm-debug.log*
